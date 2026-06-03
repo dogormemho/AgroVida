@@ -1,0 +1,774 @@
+/* ============================================================
+   AgroVida — Folha de Estilos Principal
+   Tema: orgânico, natural, cores da terra e da floresta
+   ============================================================ */
+
+/* ---------- 1. VARIÁVEIS E RESET ---------- */
+:root {
+  /* Paleta principal */
+  --green-dark:   #1e5631;
+  --green-mid:    #3a7d44;
+  --green-light:  #80c080;
+  --green-pale:   #e8f5e9;
+  --brown-dark:   #5d4037;
+  --brown-mid:    #8d6e63;
+  --brown-light:  #d7ccc8;
+  --blue-light:   #81d4fa;
+  --cream:        #fafaf6;
+  --white:        #ffffff;
+
+  /* Fundo e texto */
+  --bg-header:    var(--green-dark);
+  --bg-dicas:     #2e5d34;
+  --bg-body:      var(--cream);
+  --text-dark:    #1a2e1a;
+  --text-mid:     #3d5c3d;
+  --text-light:   #f0f7f0;
+
+  /* Tipografia */
+  --font-display: 'Georgia', 'Times New Roman', serif;
+  --font-body:    'Trebuchet MS', 'Segoe UI', sans-serif;
+
+  /* Sombras e bordas */
+  --shadow-sm:    0 2px 8px rgba(30,86,49,.10);
+  --shadow-md:    0 6px 24px rgba(30,86,49,.14);
+  --shadow-lg:    0 12px 40px rgba(30,86,49,.18);
+  --radius-sm:    8px;
+  --radius-md:    16px;
+  --radius-lg:    28px;
+
+  /* Transições */
+  --transition:   0.3s ease;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-body);
+  color: var(--text-dark);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+img, svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- 2. CONTAINER ---------- */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin-inline: auto;
+}
+
+/* ---------- 3. TIPOGRAFIA UTILITÁRIA ---------- */
+.section__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  color: var(--green-dark);
+  margin-bottom: .4rem;
+  line-height: 1.2;
+}
+
+.section__title em {
+  font-style: italic;
+  color: var(--green-mid);
+}
+
+.section__title--light,
+.section__title--light em {
+  color: var(--white);
+}
+
+.section__subtitle {
+  color: var(--text-mid);
+  font-size: 1.05rem;
+  margin-bottom: 2.8rem;
+}
+
+.section__subtitle--light {
+  color: var(--green-pale);
+}
+
+/* ---------- 4. BOTÕES ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  padding: .75rem 1.8rem;
+  border-radius: var(--radius-lg);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: background var(--transition), color var(--transition),
+              transform var(--transition), box-shadow var(--transition);
+}
+
+.btn--primary {
+  background: var(--green-mid);
+  color: var(--white);
+  border-color: var(--green-mid);
+}
+
+.btn--primary:hover,
+.btn--primary:focus-visible {
+  background: var(--green-dark);
+  border-color: var(--green-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(30,86,49,.30);
+  outline: none;
+}
+
+.btn--outline {
+  background: transparent;
+  color: var(--green-mid);
+  border-color: var(--green-mid);
+}
+
+.btn--outline:hover,
+.btn--outline:focus-visible {
+  background: var(--green-mid);
+  color: var(--white);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(30,86,49,.30);
+  outline: none;
+}
+
+/* ---------- 5. CABEÇALHO ---------- */
+.header {
+  position: relative;
+  background: var(--bg-header);
+  padding: 2.5rem 0 0;
+  overflow: hidden;
+}
+
+/* Formas decorativas de fundo */
+.header__bg-shapes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.shape {
+  position: absolute;
+  border-radius: 50%;
+  opacity: .08;
+  background: var(--green-light);
+}
+
+.shape--1 {
+  width: 320px; height: 320px;
+  top: -120px; left: -80px;
+}
+
+.shape--2 {
+  width: 200px; height: 200px;
+  top: 20px; right: 5%;
+  background: #a5d6a7;
+}
+
+.shape--3 {
+  width: 140px; height: 140px;
+  bottom: 40px; left: 40%;
+  background: #ffffff;
+}
+
+.header__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .8rem;
+  padding-bottom: 2.2rem;
+  text-align: center;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+}
+
+.logo__icon {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,.2));
+}
+
+.logo__text {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: .02em;
+  text-shadow: 0 2px 8px rgba(0,0,0,.25);
+}
+
+.logo--footer .logo__text {
+  font-size: 1.5rem;
+  color: var(--green-pale);
+}
+
+/* Slogan */
+.header__slogan {
+  font-size: 1.05rem;
+  color: var(--green-pale);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+/* Navegação */
+.nav {
+  display: flex;
+  gap: .6rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: .4rem;
+}
+
+.nav__link {
+  padding: .45rem 1.2rem;
+  border-radius: var(--radius-lg);
+  color: var(--green-pale);
+  font-size: .95rem;
+  font-weight: 500;
+  border: 1.5px solid rgba(255,255,255,.2);
+  transition: background var(--transition), color var(--transition),
+              border-color var(--transition), transform var(--transition);
+}
+
+.nav__link:hover,
+.nav__link:focus-visible {
+  background: rgba(255,255,255,.12);
+  border-color: rgba(255,255,255,.5);
+  color: var(--white);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+.nav__link--cta {
+  background: var(--green-light);
+  color: var(--green-dark);
+  border-color: var(--green-light);
+  font-weight: 700;
+}
+
+.nav__link--cta:hover,
+.nav__link--cta:focus-visible {
+  background: var(--white);
+  border-color: var(--white);
+  color: var(--green-dark);
+}
+
+/* Divisor ondulado do header */
+.wave-divider {
+  line-height: 0;
+  margin-top: -1px;
+}
+
+.wave-divider svg {
+  width: 100%;
+  height: 60px;
+}
+
+/* ---------- 6. SEÇÕES GERAIS ---------- */
+.section {
+  padding: 5rem 0;
+}
+
+/* ---------- 7. SEÇÃO SOBRE ---------- */
+.sobre__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.6rem;
+}
+
+.sobre__card {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  padding: 2rem 1.8rem;
+  box-shadow: var(--shadow-sm);
+  border-left: 4px solid var(--green-light);
+  transition: transform var(--transition), box-shadow var(--transition);
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.sobre__card.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity .6s ease, transform .6s ease, box-shadow var(--transition);
+}
+
+.sobre__card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.sobre__card-icon {
+  width: 52px;
+  height: 52px;
+  margin-bottom: 1.1rem;
+}
+
+.sobre__card h3 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--green-dark);
+  margin-bottom: .6rem;
+}
+
+.sobre__card p {
+  font-size: .95rem;
+  color: var(--text-mid);
+}
+
+/* ---------- 8. SEÇÃO DICAS ---------- */
+.dicas {
+  background: var(--bg-dicas);
+  position: relative;
+  padding-top: 0;
+}
+
+.dicas__bg-wave {
+  line-height: 0;
+  margin-bottom: -1px;
+}
+
+.dicas__bg-wave svg {
+  width: 100%;
+  height: 60px;
+}
+
+.dicas .container {
+  padding-top: 4rem;
+  padding-bottom: 1rem;
+}
+
+.dicas__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.dica__card {
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: var(--radius-md);
+  padding: 2rem 1.6rem;
+  color: var(--text-light);
+  position: relative;
+  overflow: hidden;
+  transition: background var(--transition), transform var(--transition),
+              box-shadow var(--transition);
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.dica__card.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity .6s ease, transform .6s ease,
+              background var(--transition), box-shadow var(--transition);
+}
+
+.dica__card:hover {
+  background: rgba(255,255,255,.11);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0,0,0,.2);
+}
+
+.dica__number {
+  position: absolute;
+  top: 1rem;
+  right: 1.2rem;
+  font-family: var(--font-display);
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: rgba(255,255,255,.07);
+  line-height: 1;
+  user-select: none;
+}
+
+.dica__icon {
+  font-size: 2.2rem;
+  margin-bottom: .9rem;
+  line-height: 1;
+}
+
+.dica__card h3 {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--green-pale);
+  margin-bottom: .6rem;
+}
+
+.dica__card p {
+  font-size: .92rem;
+  color: rgba(240,247,240,.75);
+  line-height: 1.65;
+}
+
+/* ---------- 9. SEÇÃO QUIZ ---------- */
+.quiz {
+  background: var(--bg-body);
+}
+
+.quiz__box {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 3rem 2.5rem;
+  box-shadow: var(--shadow-lg);
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+/* Tela inicial */
+.quiz__start {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.quiz__start-icon {
+  font-size: 4rem;
+  line-height: 1;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-8px); }
+}
+
+.quiz__start h3 {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  color: var(--green-dark);
+}
+
+.quiz__start p {
+  color: var(--text-mid);
+  max-width: 420px;
+}
+
+/* Barra de progresso */
+.quiz__progress {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.8rem;
+}
+
+.quiz__progress-bar {
+  flex: 1;
+  height: 8px;
+  background: var(--green-pale);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.quiz__progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--green-mid), var(--green-light));
+  border-radius: 99px;
+  transition: width .4s ease;
+  width: 10%;
+}
+
+.quiz__progress-label {
+  font-size: .85rem;
+  color: var(--text-mid);
+  white-space: nowrap;
+}
+
+/* Texto da pergunta */
+.quiz__question-text {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--green-dark);
+  margin-bottom: 1.4rem;
+  line-height: 1.5;
+}
+
+/* Opções */
+.quiz__options {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+}
+
+.quiz__option {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: .85rem 1.2rem;
+  background: var(--cream);
+  border: 2px solid var(--brown-light);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: .97rem;
+  color: var(--text-dark);
+  font-family: var(--font-body);
+  text-align: left;
+  transition: background var(--transition), border-color var(--transition),
+              transform var(--transition), box-shadow var(--transition);
+  width: 100%;
+}
+
+.quiz__option:hover:not(:disabled) {
+  background: var(--green-pale);
+  border-color: var(--green-mid);
+  transform: translateX(4px);
+  box-shadow: var(--shadow-sm);
+}
+
+.quiz__option:focus-visible {
+  outline: 3px solid var(--green-mid);
+  outline-offset: 2px;
+}
+
+.quiz__option.correta {
+  background: #e8f5e9;
+  border-color: #4caf50;
+  color: #1b5e20;
+  font-weight: 600;
+}
+
+.quiz__option.incorreta {
+  background: #ffebee;
+  border-color: #e57373;
+  color: #b71c1c;
+}
+
+.quiz__option .option-letter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--brown-light);
+  font-weight: 700;
+  font-size: .82rem;
+  flex-shrink: 0;
+  transition: background var(--transition), color var(--transition);
+}
+
+.quiz__option.correta   .option-letter { background: #4caf50; color: #fff; }
+.quiz__option.incorreta .option-letter { background: #e57373; color: #fff; }
+
+/* Feedback */
+.quiz__feedback {
+  margin-top: 1.2rem;
+  padding: .9rem 1.2rem;
+  border-radius: var(--radius-sm);
+  font-size: .95rem;
+  font-weight: 500;
+  animation: fadeIn .3s ease;
+}
+
+.quiz__feedback.feedback--ok {
+  background: #e8f5e9;
+  color: #2e7d32;
+  border-left: 4px solid #4caf50;
+}
+
+.quiz__feedback.feedback--err {
+  background: #ffebee;
+  color: #c62828;
+  border-left: 4px solid #e57373;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Botão próxima pergunta */
+.quiz__next-btn {
+  margin-top: 1.4rem;
+}
+
+/* Resultado final */
+.quiz__result {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  animation: fadeIn .5s ease;
+}
+
+.quiz__result-icon {
+  font-size: 4.5rem;
+  line-height: 1;
+}
+
+.quiz__result-score {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--green-dark);
+}
+
+.quiz__result-msg {
+  font-size: 1.1rem;
+  color: var(--text-mid);
+  max-width: 360px;
+}
+
+.quiz__result-bar-wrap {
+  width: 100%;
+  max-width: 340px;
+  height: 12px;
+  background: var(--green-pale);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.quiz__result-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--green-mid), var(--green-light));
+  border-radius: 99px;
+  transition: width .8s ease;
+}
+
+/* ---------- 10. RODAPÉ ---------- */
+.footer {
+  background: var(--green-dark);
+  color: var(--green-pale);
+  position: relative;
+}
+
+.footer__wave {
+  line-height: 0;
+  margin-top: -1px;
+}
+
+.footer__wave svg {
+  width: 100%;
+  height: 50px;
+}
+
+.footer__body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .6rem;
+  padding: 2.5rem 1rem 3rem;
+  text-align: center;
+}
+
+.footer__tagline {
+  font-size: .95rem;
+  color: var(--green-light);
+}
+
+.footer__copy {
+  font-size: .82rem;
+  color: rgba(232,245,233,.45);
+}
+
+/* ---------- 11. ANIMAÇÕES DE ENTRADA (Scroll) ---------- */
+[data-animate] {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+/* ---------- 12. RESPONSIVIDADE ---------- */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .header__content {
+    gap: .6rem;
+  }
+
+  .logo__text {
+    font-size: 1.8rem;
+  }
+
+  .quiz__box {
+    padding: 2rem 1.4rem;
+  }
+
+  .dicas__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sobre__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .section {
+    padding: 3.5rem 0;
+  }
+
+  .logo__icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .logo__text {
+    font-size: 1.55rem;
+  }
+
+  .header__slogan {
+    font-size: .88rem;
+  }
+
+  .nav__link {
+    padding: .38rem 1rem;
+    font-size: .88rem;
+  }
+
+  .quiz__box {
+    padding: 1.6rem 1rem;
+  }
+
+  .quiz__question-text {
+    font-size: 1.05rem;
+  }
+
+  .quiz__option {
+    font-size: .9rem;
+  }
+
+  .section__title {
+    font-size: 1.7rem;
+  }
+}
+
+/* Redução de movimento para acessibilidade */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}

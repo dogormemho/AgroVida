@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroVida – Cultivando um futuro sustentável</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== CABEÇALHO ========== -->
+  <header class="header">
+    <div class="header__bg-shapes" aria-hidden="true">
+      <span class="shape shape--1"></span>
+      <span class="shape shape--2"></span>
+      <span class="shape shape--3"></span>
+    </div>
+    <div class="header__content">
+      <!-- Logotipo com ícone SVG inline -->
+      <div class="logo" aria-label="AgroVida">
+        <svg class="logo__icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" fill="#2d6a2d" opacity="0.15"/>
+          <path d="M24 38 C24 38 10 28 10 18 C10 12 16 8 24 14 C32 8 38 12 38 18 C38 28 24 38 24 38Z" fill="#4a9e4a"/>
+          <path d="M24 38 L24 18" stroke="#2d6a2d" stroke-width="2" stroke-linecap="round"/>
+          <path d="M24 26 C20 22 14 22 12 20" stroke="#2d6a2d" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M24 30 C28 26 34 26 36 24" stroke="#2d6a2d" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="logo__text">AgroVida</span>
+      </div>
+      <p class="header__slogan">Cultivando um futuro sustentável</p>
+
+      <!-- Navegação principal -->
+      <nav class="nav" aria-label="Menu principal">
+        <a href="#sobre" class="nav__link">Sobre</a>
+        <a href="#dicas" class="nav__link">Dicas</a>
+        <a href="#quiz" class="nav__link nav__link--cta">Quiz</a>
+      </nav>
+    </div>
+
+    <!-- Divisor orgânico -->
+    <div class="wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="var(--bg-body)"/>
+      </svg>
+    </div>
+  </header>
+
+  <!-- ========== SEÇÃO SOBRE ========== -->
+  <section id="sobre" class="section sobre">
+    <div class="container">
+      <h2 class="section__title">Sobre a <em>AgroVida</em></h2>
+      <p class="section__subtitle">Entenda os pilares de uma relação saudável entre humanos e natureza.</p>
+
+      <div class="sobre__grid">
+
+        <!-- Card 1 -->
+        <article class="sobre__card" data-animate>
+          <div class="sobre__card-icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 34C20 34 6 24 6 14C6 9 12 5 20 11C28 5 34 9 34 14C34 24 20 34 20 34Z" fill="var(--green-mid)" opacity="0.8"/>
+              <path d="M20 34 L20 14" stroke="var(--green-dark)" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Agricultura Sustentável</h3>
+          <p>A agricultura sustentável busca produzir alimentos de forma responsável, preservando os recursos naturais para as gerações futuras. Técnicas como rotação de culturas, plantio direto e controle biológico de pragas reduzem o impacto ambiental e mantêm a fertilidade do solo.</p>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="sobre__card" data-animate>
+          <div class="sobre__card-icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="13" stroke="var(--green-mid)" stroke-width="2.5" fill="none"/>
+              <path d="M14 20 Q20 10 26 20 Q20 30 14 20Z" fill="var(--green-mid)" opacity="0.7"/>
+            </svg>
+          </div>
+          <h3>Preservação do Meio Ambiente</h3>
+          <p>Proteger florestas, rios e biodiversidade é essencial para o equilíbrio do planeta. Práticas como manutenção de matas ciliares, criação de corredores ecológicos e redução do uso de agrotóxicos ajudam a preservar os ecossistemas e garantir serviços ambientais fundamentais.</p>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="sobre__card" data-animate>
+          <div class="sobre__card-icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 8 C20 8 10 16 10 24 C10 29.5 14.5 34 20 34 C25.5 34 30 29.5 30 24 C30 16 20 8 20 8Z" fill="var(--blue-light)" opacity="0.8"/>
+              <path d="M20 28 C17 26 16 23 17 21" stroke="var(--green-dark)" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Uso Consciente da Água</h3>
+          <p>A água é um recurso finito e fundamental para a vida. No campo, sistemas de irrigação eficientes como gotejamento, captação de água da chuva e reuso de águas cinzas reduzem o consumo e evitam o desperdício, garantindo disponibilidade para todos.</p>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="sobre__card" data-animate>
+          <div class="sobre__card-icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="22" width="20" height="10" rx="3" fill="var(--brown-light)" opacity="0.8"/>
+              <path d="M20 22 L20 10" stroke="var(--green-mid)" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="15" cy="8" r="4" fill="var(--green-mid)" opacity="0.8"/>
+              <circle cx="25" cy="8" r="4" fill="var(--green-light)" opacity="0.8"/>
+            </svg>
+          </div>
+          <h3>Importância da Produção de Alimentos</h3>
+          <p>Produzir alimentos de forma local e sustentável fortalece a segurança alimentar, gera renda para comunidades rurais e reduz a dependência de longas cadeias de transporte. Hortas urbanas, feiras orgânicas e agroflorestas são exemplos de como todos podem contribuir.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SEÇÃO DE DICAS ========== -->
+  <section id="dicas" class="section dicas">
+    <div class="dicas__bg-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C360,80 720,0 1080,40 C1260,60 1380,30 1440,40 L1440,0 L0,0 Z" fill="var(--bg-body)"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <h2 class="section__title section__title--light">Dicas <em>Sustentáveis</em></h2>
+      <p class="section__subtitle section__subtitle--light">Pequenas ações que fazem uma grande diferença.</p>
+
+      <div class="dicas__grid">
+
+        <!-- Dica 1 -->
+        <article class="dica__card" data-animate>
+          <div class="dica__number" aria-hidden="true">01</div>
+          <div class="dica__icon" aria-hidden="true">💧</div>
+          <h3>Economia de Água na Irrigação</h3>
+          <p>Prefira irrigação por gotejamento, que entrega água diretamente às raízes das plantas. Regue no início da manhã ou ao entardecer para reduzir a evaporação. Instale cisternas para captar água da chuva e reutilize-a na lavoura.</p>
+        </article>
+
+        <!-- Dica 2 -->
+        <article class="dica__card" data-animate>
+          <div class="dica__number" aria-hidden="true">02</div>
+          <div class="dica__icon" aria-hidden="true">🌱</div>
+          <h3>Compostagem</h3>
+          <p>Transforme restos de alimentos, cascas de frutas e legumes em adubo orgânico nutritivo. A compostagem reduz o lixo doméstico e melhora a qualidade do solo, eliminando a necessidade de fertilizantes químicos e economizando recursos.</p>
+        </article>
+
+        <!-- Dica 3 -->
+        <article class="dica__card" data-animate>
+          <div class="dica__number" aria-hidden="true">03</div>
+          <div class="dica__icon" aria-hidden="true">🌳</div>
+          <h3>Plantio de Árvores</h3>
+          <p>Plante árvores nativas ao redor de sua propriedade para criar sombra, atrair polinizadores, proteger nascentes e sequestrar carbono. Espécies frutíferas nativas ainda fornecem alimento para a fauna local e complementam a produção familiar.</p>
+        </article>
+
+        <!-- Dica 4 -->
+        <article class="dica__card" data-animate>
+          <div class="dica__number" aria-hidden="true">04</div>
+          <div class="dica__icon" aria-hidden="true">🥗</div>
+          <h3>Redução do Desperdício de Alimentos</h3>
+          <p>Planeje suas refeições, armazene corretamente os alimentos e aproveite integralmente frutas e legumes. Talos, folhas e cascas são nutritivos e podem enriquecer receitas. O que não for consumido pode ir para a compostagem.</p>
+        </article>
+
+        <!-- Dica 5 -->
+        <article class="dica__card" data-animate>
+          <div class="dica__number" aria-hidden="true">05</div>
+          <div class="dica__icon" aria-hidden="true">🐛</div>
+          <h3>Controle Biológico de Pragas</h3>
+          <p>Incentive a presença de predadores naturais como joaninhas, vespas parasitoides e pássaros. Use caldas naturais à base de alho, pimenta ou nim. Essa abordagem elimina a necessidade de agrotóxicos e mantém o equilíbrio do ecossistema.</p>
+        </article>
+
+        <!-- Dica 6 -->
+        <article class="dica__card" data-animate>
+          <div class="dica__number" aria-hidden="true">06</div>
+          <div class="dica__icon" aria-hidden="true">☀️</div>
+          <h3>Energia Solar no Campo</h3>
+          <p>Instale painéis solares para alimentar bombas de irrigação, iluminação e equipamentos rurais. A energia solar reduz os custos com eletricidade, diminui a emissão de carbono e garante autonomia energética mesmo em áreas remotas.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SEÇÃO QUIZ ========== -->
+  <section id="quiz" class="section quiz">
+    <div class="container">
+      <h2 class="section__title">Teste seu <em>Conhecimento</em></h2>
+      <p class="section__subtitle">10 perguntas sobre sustentabilidade e agricultura. Boa sorte!</p>
+
+      <!-- Caixa do quiz -->
+      <div class="quiz__box" id="quiz-box" role="region" aria-live="polite" aria-label="Quiz interativo">
+
+        <!-- Tela inicial -->
+        <div class="quiz__start" id="quiz-start">
+          <div class="quiz__start-icon" aria-hidden="true">🌿</div>
+          <h3>Pronto para o desafio?</h3>
+          <p>Responda 10 perguntas de múltipla escolha e descubra o quanto você sabe sobre agricultura sustentável.</p>
+          <button class="btn btn--primary" id="btn-start" onclick="iniciarQuiz()">Iniciar Quiz</button>
+        </div>
+
+        <!-- Pergunta ativa (oculto inicialmente) -->
+        <div class="quiz__question-area" id="quiz-question-area" hidden>
+          <div class="quiz__progress">
+            <div class="quiz__progress-bar">
+              <div class="quiz__progress-fill" id="progress-fill"></div>
+            </div>
+            <span class="quiz__progress-label" id="progress-label">Pergunta 1 de 10</span>
+          </div>
+
+          <p class="quiz__question-text" id="question-text"></p>
+
+          <div class="quiz__options" id="quiz-options" role="group" aria-label="Opções de resposta"></div>
+
+          <div class="quiz__feedback" id="quiz-feedback" hidden>
+            <p id="feedback-text"></p>
+          </div>
+
+          <button class="btn btn--primary quiz__next-btn" id="btn-next" onclick="proximaPergunta()" hidden>
+            Próxima Pergunta →
+          </button>
+        </div>
+
+        <!-- Resultado final (oculto inicialmente) -->
+        <div class="quiz__result" id="quiz-result" hidden>
+          <div class="quiz__result-icon" id="result-icon" aria-hidden="true"></div>
+          <h3 class="quiz__result-score" id="result-score"></h3>
+          <p class="quiz__result-msg" id="result-msg"></p>
+          <div class="quiz__result-bar-wrap">
+            <div class="quiz__result-bar" id="result-bar"></div>
+          </div>
+          <button class="btn btn--outline" onclick="reiniciarQuiz()">Tentar Novamente</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RODAPÉ ========== -->
+  <footer class="footer">
+    <div class="footer__wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,30 C480,60 960,0 1440,30 L1440,60 L0,60 Z" fill="var(--green-dark)"/>
+      </svg>
+    </div>
+    <div class="footer__body">
+      <div class="logo logo--footer" aria-label="AgroVida">
+        <svg class="logo__icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M24 38 C24 38 10 28 10 18 C10 12 16 8 24 14 C32 8 38 12 38 18 C38 28 24 38 24 38Z" fill="#a8d5a2"/>
+          <path d="M24 38 L24 18" stroke="white" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="logo__text">AgroVida</span>
+      </div>
+      <p class="footer__tagline">AgroVida – Educação para um futuro sustentável</p>
+      <p class="footer__copy">© 2025 AgroVida. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
